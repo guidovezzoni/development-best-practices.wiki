@@ -9,5 +9,5 @@ Changing companies and projects I always find myself writing down the same guide
 
 * workflow
 * branches
-* commits
+* [[Commits|commit]]
 * PRs
