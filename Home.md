@@ -7,7 +7,11 @@ _"A best practice is a method or technique that has been generally accepted as s
 
 Changing companies and projects I always find myself writing down the same guidelines from scratch, the idea is to use this wiki as a single source of truth for the projects I'll be involved with in future.
 
-* workflow
-* branches
+* [[Workflow]]
+* [[Branches]]
 * [[Commits|commit]]
-* PRs
+* [[PRs]]
+
+
+Also:
+* [[Naming convention]]
