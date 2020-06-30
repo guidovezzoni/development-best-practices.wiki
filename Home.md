@@ -19,7 +19,7 @@ Also:
 * [[Naming convention]]
 
 Working style:
-* Chat
+* [[Chats]]
 * [[Meetings]]
 
 Pandemic Work From Home:
