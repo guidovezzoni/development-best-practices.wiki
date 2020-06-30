@@ -7,3 +7,5 @@ Chat DOs:
 
 Chat DON'Ts:
 * DON'T notify the whole channel unless it's really really needed
+
+More on async communication style on [Written communication is remote work super power](https://snir.dev/blog/remote-async-communication)
