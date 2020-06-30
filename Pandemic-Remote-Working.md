@@ -11,4 +11,4 @@ Here are some considerations:
   * ideally they shouldn't be too long either, better to go for half an hour meetings rather than 1 hour
   * more about meetings in [[Meetings]]
 
-More on async topic on [Written communication is remote work super power](https://snir.dev/blog/remote-async-communication)
+More on async communication style on [Written communication is remote work super power](https://snir.dev/blog/remote-async-communication)
