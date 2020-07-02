@@ -14,3 +14,4 @@ Meetings sometime are really needed, if you are planning to organise one here ar
 * DON'T setup meetings outside the working hours, people will have other commitments, kids or family to take care of. This seems obvious but it isn't especially in a pandemic-forced-lockdown
 * DON'T wait until everyone has joined, this will "authorise" more people to be late
 * DON'T overrun, this will force people in being late in other meetings or task.
+* DON'T move the meeting around multiple times, it creates confusion and an avalanche effect on other meetings (🤦)
