@@ -7,7 +7,7 @@ _"A best practice is a method or technique that has been generally accepted as s
 
 Changing companies and projects I always find myself writing down the same guidelines from scratch, the idea is to use this wiki as a single source of truth for all the projects I'll be involved with in future.
 
-Of course some of them could/should be changed, but bearing in mind that the more we depart from best practices the more we are experimenting a new model without previous feedbacks on how effective and safe it is.
+Of course some of the guidelines could or should be changed, but bearing in mind that the more we depart from best practices, the more we are venturing into a new process without feedbacks on how effective and safe that is.
 
 Code writing
 * [[Workflow]]
