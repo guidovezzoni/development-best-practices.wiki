@@ -18,7 +18,10 @@ Code writing
 Also:
 * [[Naming convention]]
 
-Working style:
+Continuous Integration and Deployment
+* [[CI]]
+
+Team Cooperation:
 * [[Chats]]
 * [[Meetings]]
 
