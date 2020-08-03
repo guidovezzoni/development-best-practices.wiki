@@ -9,7 +9,7 @@ Changing companies and projects I always find myself writing down the same guide
 
 Of course some of the guidelines could or should be changed, but bearing in mind that the more we depart from best practices, the more we are venturing into a new process without feedbacks on how effective and safe that is.
 
-Code writing
+Code writing and daily operations
 * [[Workflow]]
 * [[Branches]]
 * [[Commits|commit]]
@@ -18,8 +18,9 @@ Code writing
 Also:
 * [[Naming convention]]
 
-Continuous Integration and Deployment
-* [[CI]]
+Release, Continuous Integration, Deployment
+* [[CI|Continuous Integration]]
+* [[Versioning]]
 
 Team Cooperation:
 * [[Chats]]
