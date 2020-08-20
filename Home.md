@@ -15,8 +15,9 @@ Code writing and daily operations
 * [[Commits|commit]]
 * [[PRs]]
 
-Also:
+Coding:
 * [[Naming convention]]
+* [[Dependencies]]
 
 Release, Continuous Integration, Deployment
 * [[CI|Continuous Integration]]
