@@ -9,11 +9,14 @@ Changing companies and projects I always find myself writing down the same guide
 
 Of course some of the guidelines could or should be changed, but bearing in mind that the more we depart from best practices, the more we are venturing into a new process without feedbacks on how effective and safe that is.
 
-Code writing and daily operations
+Development processes:
 * [[Workflow]]
 * [[Branches]]
 * [[Commits|commit]]
 * [[PRs]]
+
+Tasks/Tickets:
+* [[Tickets Estimations]]
 
 Coding:
 * [[Naming convention]]
