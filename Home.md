@@ -32,3 +32,6 @@ Team Cooperation:
 
 Pandemic Work From Home:
 * [[Pandemic Remote Working]]
+
+Android Specific Behaviours:
+* [[Dates and times format]]
