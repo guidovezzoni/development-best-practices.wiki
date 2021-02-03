@@ -13,7 +13,7 @@ Here are some resources:
 I personally prefer to treat all acronyms as words, but other solutions might be acceptable too as long as they apply to the whole codebase and team.
 
 ## Abbreviations
-Abbreviation should be avoided because make code less readable and more prone to misunderstanding, for example:
+Abbreviations should be avoided because make code less readable and more prone to misunderstanding, for example:
 * label could be `l` or `lbl` or `lab` depending on the code author
 * `sw` could be switch or could be ScrollView or SearchView or SurfaceView
 So the apparent gain in readability actually adds confusion and the reader will actually stop, think at what `swMain` really refers to rather than trying to understand the logic of the code.
@@ -29,3 +29,10 @@ Abbreviation for UI elements could also be considered a sort of Hungarian notati
 * It's harder to remember the names
 
 (Source [Wikipedia's Hungarian notation page](https://en.wikipedia.org/wiki/Hungarian_notation#Disadvantages))
+
+Some quotes about code readability:
+* Code is written to be read by humans, not computers
+* Always code as if the guy who ends up maintaining your code will be a violent psychopath who knows where you live
+* “Any fool can write code that a computer can understand. Good programmers write code that humans can understand.” -- Martin Fowler, "Refactoring: Improving the Design of Existing Code"
+
+(Source [Are short abbreviated method/function names that don't use full words bad practice or a matter of style?](https://softwareengineering.stackexchange.com/questions/46894/are-short-abbreviated-method-function-names-that-dont-use-full-words-bad-practi) )
